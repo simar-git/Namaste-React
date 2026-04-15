@@ -27,6 +27,9 @@
 // </div>; */}
 // we need to make a strucure like this:
 
+import React from "react";
+import ReactDOM from "react-dom/client";
+
 let element = React.createElement("div", { className: "parent" }, [
   React.createElement("div", { className: "child" }, [
     React.createElement("h1", { className: "heading" }, "Hello!! World"),
@@ -38,6 +41,6 @@ let element = React.createElement("div", { className: "parent" }, [
   ]),
 ]);
 
-let root = ReactDOM.createRoot(document.querySelector("body"));
+let root = ReactDOM.createRoot(document.querySelector("#root"));
 
 root.render(element);
